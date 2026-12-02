@@ -1,9 +1,12 @@
-/* Persistent text ribbon and responsive category navigation. */
+/* Seamless text ribbon and responsive category navigation. */
 .header{padding-inline:max(30px,calc((100vw - 1540px)/2 + 44px))}
 .section-pad{padding-inline:max(30px,calc((100vw - 1540px)/2 + 44px))}
 .ticker{padding:18px 0;font-size:12px;letter-spacing:3px;background:#d84a2c}
-.ticker>div{display:flex;align-items:center;width:max-content;animation:none!important;transform:none!important}
-.ticker-group{display:flex;align-items:center;gap:36px;padding-right:36px;flex-shrink:0}
+.ticker>div{display:flex;align-items:center;width:max-content;animation:tickerLoop 64s linear infinite;will-change:transform}
+.ticker-group{display:flex;align-items:center;justify-content:space-between;min-width:25vw;gap:36px;padding-right:36px;flex-shrink:0}
+/* Eight equal groups: four fill at least a viewport, four repeat the same text. */
+@keyframes tickerLoop{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker>div{animation:none;will-change:auto}}
 .ticker-group i{font-style:normal;font-size:17px;color:#f4c098}
 .catalog>.section-heading{align-items:center;margin-bottom:30px}
 .catalog>.section-heading h2{font-size:clamp(30px,3vw,42px)}
