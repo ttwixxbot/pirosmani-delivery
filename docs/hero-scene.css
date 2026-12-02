@@ -87,6 +87,10 @@
 @media(max-width:600px){.scene-caption{top:0;left:6%;font-size:7px}.scene-word{top:29px}.fire-seal{width:53px;height:53px;top:24px;right:5%}.fire-seal b{font-size:22px}.fire-seal span{font-size:6px}.skewer-assembly{top:28%}.meat-label{top:101%}}
 @media(min-width:2000px){.hero-stage{max-width:1760px;gap:35px}.hero-live h1{font-size:94px}.live-scene{height:740px}.hero-bottom-note{max-width:1672px}.hero-live .hero-copy p{font-size:18px}.hero-pairing img{width:63px;height:63px}.hero-pairing button>span{font-size:15px}.hero-pairing small{font-size:11px}}
 .fire-seal{display:none}
+/* More exposed steel at both ends; a single flat SVG stays below every piece. */
+.meat-piece{width:28%}.piece-lamb{left:16%}.piece-pork{left:42%}.piece-chicken{left:68%}
+.metal-skewer{z-index:0}.meat-piece{z-index:2}.meat-piece.is-active{z-index:4}
+@media(max-width:600px){.skewer-assembly{width:100%}.meat-piece{width:28%}.piece-lamb{left:15%}.piece-pork{left:41%}.piece-chicken{left:67%}.meat-label{font-size:11px;min-width:80px}.meat-label small{font-size:8px}}
 @media(min-width:901px){.piece-lamb .meat-label{top:96%}}
 @media(min-width:2000px){.piece-lamb .meat-label{top:92%}}
 @media(min-width:601px) and (max-width:900px){.meat-label{top:96%}}

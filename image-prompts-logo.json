@@ -1,0 +1,8 @@
+{
+  "generator": "OpenAI imagegen",
+  "reference": "Логотип кафе, предоставленный заказчиком",
+  "prompt": "Edit target: the attached original Russian restaurant logo. Carefully redraw and modestly refresh this SAME logo, preserve its recognizable composition and personality: elegant calligraphic red outline of chef's toque and chef profile on left, hand making OK chef gesture on right, flowing looping line leading down to a serving cloche, the Cyrillic word «КАФЕ» inside the cloche, and «Пиросмани» in large traditional Georgian-inspired Cyrillic lettering inside the wide ornamental oval plaque at bottom. Preserve all those elements and the decorative curls and frame. Clean confident smooth vector-like contours, consistent balanced line weight, improved symmetry of plaque ornament and optical spacing, sharply legible exact text КАФЕ and Пиросмани, recognizable heritage cafe logo, not a radical redesign. One single rich warm vermilion red #e34a32 flat ink for all strokes and letters; no shading, no gradient, no photorealism, no mockup. Genuine transparent background including inside the shapes, no white fill or paper. Centered complete entire logo, tightly framed with small safe margin, portrait 4:5 composition. No additional words, no website URL, no new symbols. This is the master logo asset to place on the restaurant website.",
+  "transparent": true,
+  "master": "docs/assets/pirosmani-logo-master.png",
+  "web": "docs/assets/pirosmani-logo.webp"
+}

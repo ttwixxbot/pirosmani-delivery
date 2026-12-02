@@ -2,6 +2,7 @@
 'use strict';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],core=window.CartCore,MENU=window.MENU,money=n=>new Intl.NumberFormat('ru-RU').format(n)+' ₽',esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let submitting=false;
 let cart=[],category='Мангал',query='',toastTimer,productQty=1,lastTrigger=null;
 try{cart=core.restore(JSON.parse(localStorage.getItem('pirosmani-cart-v1')||'[]'))}catch{}
 const card=(item,i=0,badge='')=>{const v=item.variants[0];return '<article class="dish-card" style="animation-delay:'+Math.min(i*35,210)+'ms"><button class="dish-image-button" data-product="'+item.id+'" aria-label="Подробнее: '+esc(item.name)+'">'+(badge?'<span class="dish-badge '+(badge==='С огня'?'red':'')+'">'+badge+'</span>':'')+'<img src="'+item.image+'" alt="'+esc(item.name)+'" loading="lazy" decoding="async" width="600" height="450"></button><div class="dish-body"><button class="dish-title" data-product="'+item.id+'">'+esc(item.name)+'</button><div class="dish-weight">'+esc(v.weight)+(item.variants.length>1?' · есть 1 кг':'')+(item.byWeight?' · цена за 100 г':'')+'</div><div class="dish-bottom"><span class="dish-price">'+money(v.price)+'</span><button class="add-button" data-add="'+item.id+'" aria-label="Добавить: '+esc(item.name)+'">В корзину <span>+</span></button></div></div></article>'};
@@ -25,7 +26,7 @@ function notify(text){$('#toast').textContent=text;$('#toast').classList.add('sh
 function persist(){try{localStorage.setItem('pirosmani-cart-v1',JSON.stringify(cart.map(({id,variant,options,qty})=>({id,variant,options,qty}))))}catch{}updateCounters();renderCart()}
 function updateCounters(){const count=cart.reduce((n,l)=>n+l.qty,0);$$('.cart-count').forEach(el=>el.textContent=count);$$('.cart-total').forEach(el=>el.textContent=money(core.total(cart)));$('.mobile-cart').classList.toggle('visible',count>0);$('.cart-button').setAttribute('aria-label','Открыть корзину: '+count+' позиций, '+money(core.total(cart)))}
 function fly(source,id){const dest=innerWidth<=600&&$('.mobile-cart').classList.contains('visible')?$('.mobile-cart'):$('.cart-button');dest.classList.remove('bump');requestAnimationFrame(()=>dest.classList.add('bump'));if(reduced||!source)return;const rect=source.getBoundingClientRect(),to=dest.getBoundingClientRect();const image=document.createElement('img');image.className='flying-dish';image.src=core.get(id).image;image.alt='';image.style.left=rect.left+rect.width/2-40+'px';image.style.top=rect.top+rect.height/2-40+'px';document.body.appendChild(image);const dx=to.left+to.width/2-(rect.left+rect.width/2),dy=to.top+to.height/2-(rect.top+rect.height/2);const animation=image.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:'translate('+dx*.45+'px,'+(dy-100)+'px) scale(.65)',opacity:.9,offset:.55},{transform:'translate('+dx+'px,'+dy+'px) scale(.12)',opacity:0}],{duration:760,easing:'cubic-bezier(.3,.1,.4,1)'});animation.onfinish=()=>image.remove()}
-function add(id,variant=0,options={},qty=1,source=null){const l=core.line(id,variant,options,qty),old=cart.find(x=>x.key===l.key);if(old){if(old.qty===99){notify('Максимум 99 порций одной позиции');return}old.qty=Math.min(99,old.qty+l.qty)}else cart.push(l);persist();fly(source,id);notify(core.get(id).name+' — в корзине')}
+function add(id,variant=0,options={},qty=1,source=null){if(submitting){notify('Дождитесь завершения отправки заказа');return}const l=core.line(id,variant,options,qty),old=cart.find(x=>x.key===l.key);if(old){if(old.qty===99){notify('Максимум 99 порций одной позиции');return}old.qty=Math.min(99,old.qty+l.qty)}else cart.push(l);persist();fly(source,id);notify(core.get(id).name+' — в корзине')}
 function openDialog(dialog,trigger){lastTrigger=trigger||document.activeElement;dialog.showModal()}
 $$('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
 $$('dialog').forEach(d=>{d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}});d.addEventListener('close',()=>lastTrigger?.focus?.())});
@@ -43,7 +44,7 @@ function renderCart(){
  $('#order-ready').hidden=true;$('#order-form').hidden=false;updateCounters();
 }
 document.addEventListener('click',e=>{
- const target=e.target.closest('button');if(!target)return;
+ const target=e.target.closest('button');if(!target)return;if(submitting&&target.closest('#cart-dialog'))return;
  if(target.hasAttribute('data-product'))product(target.dataset.product,target);
  if(target.hasAttribute('data-add')){const item=core.get(target.dataset.add);if(item.variants.length>1||core.optionGroups(item).length||item.byWeight)product(item.id,target);else add(item.id,0,{},1,target.closest('.dish-card').querySelector('img'))}
  if(target.hasAttribute('data-quick-add'))add(target.dataset.quickAdd,0,{},1,target);
@@ -54,14 +55,20 @@ document.addEventListener('click',e=>{
 $('#search').addEventListener('input',e=>{query=e.target.value;renderMenu()});$('#clear-search').onclick=()=>{query='';$('#search').value='';renderMenu()};
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA'].includes(document.activeElement.tagName)&&!$('dialog[open]')){e.preventDefault();$('#menu').scrollIntoView();$('#search').focus()}});
 document.addEventListener('pirosmani:add',e=>{if(core.get(e.detail?.id))add(e.detail.id,0,{},1,e.detail.source)});
-const form=$('#order-form');
-$$('input[name="delivery"]').forEach(el=>el.onchange=()=>{const pickup=form.elements.delivery.value==='pickup';$('#address-field').hidden=pickup;form.elements.address.required=!pickup;$('#pickup-address').hidden=!pickup});
-form.elements.phone.addEventListener('input',()=>form.elements.phone.setCustomValidity(''));
-form.addEventListener('submit',e=>{e.preventDefault();$('#form-error').textContent='';if(!cart.length){$('#form-error').textContent='Сначала добавьте блюда в корзину.';return}const phone=form.elements.phone.value,digits=phone.replace(/\D/g,'');if(digits.length<10||digits.length>15){form.elements.phone.setCustomValidity('Укажите телефон: от 10 до 15 цифр');form.elements.phone.reportValidity();return}const values=Object.fromEntries(new FormData(form));if(!values.name.trim()||(values.delivery!=='pickup'&&values.address.trim().length<5)){$('#form-error').textContent='Проверьте имя и адрес доставки.';return}const text=core.order(cart,{...values,comment:values.comment||'',address:values.address||''});$('#order-text').value=text;$('#telegram-order').href='https://t.me/pirosmanidonetsk?text='+encodeURIComponent(text);form.hidden=true;$('#order-ready').hidden=false;$('#order-ready').scrollIntoView({behavior:reduced?'instant':'smooth',block:'start'});$('#telegram-order').focus()});
-const downloadOrder=document.createElement('button');downloadOrder.type='button';downloadOrder.className='button outline full';downloadOrder.textContent='Скачать заказ текстом';$('#copy-order').after(downloadOrder);downloadOrder.onclick=()=>{const blob=new Blob([$('#order-text').value],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Заказ-Пиросмани.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)};
-form.addEventListener('submit',()=>{if($('#order-ready').hidden)return;const value=$('#order-text').value;if(value.length>3500){$('#telegram-order').href='https://t.me/pirosmanidonetsk';$('#order-ready>p').textContent='Большой заказ подготовлен. Скачайте его текстом и прикрепите файл в Telegram. Заказ ещё не отправлен.'}else $('#order-ready>p').textContent='Заказ ещё не отправлен. Откройте Telegram и отправьте подготовленный текст ресторану.'});
-$('#edit-order').onclick=()=>{$('#order-ready').hidden=true;form.hidden=false;form.elements.name.focus()};
-$('#copy-order').onclick=async()=>{try{await navigator.clipboard.writeText($('#order-text').value);notify('Текст заказа скопирован')}catch{$('#order-text').focus();$('#order-text').select();notify('Выделили текст — скопируйте его вручную')}};
+const form=$('#order-form'),sendOrder=window.OrderService.createSender({endpoint:window.ORDER_CONFIG.endpoint});
+const addressFields=$('#address-fields');
+function updateDelivery(){const pickup=form.elements.delivery.value==='pickup';addressFields.hidden=pickup;addressFields.disabled=pickup;$('#pickup-address').hidden=!pickup}
+$$('input[name="delivery"]').forEach(el=>el.onchange=updateDelivery);updateDelivery();
+form.addEventListener('submit',async e=>{
+ e.preventDefault();if(submitting)return;$('#form-error').textContent='';
+ let order;try{order=window.OrderService.payload(cart,Object.fromEntries(new FormData(form)))}catch(error){$('#form-error').textContent=error.message;return}
+ submitting=true;const button=$('#submit-order');button.disabled=true;button.textContent='Отправляем заказ…';form.setAttribute('aria-busy','true');
+ try{
+  const receipt=await sendOrder(order);
+  cart=[];persist();form.reset();updateDelivery();$('#checkout').hidden=false;form.hidden=true;$('#receipt-number').textContent=receipt.orderId;$('#receipt-phone').textContent=order.customer.phone;$('#order-ready').hidden=false;$('#order-ready').focus();
+ }catch(error){$('#form-error').textContent=error.message;$('#form-error').scrollIntoView({block:'nearest',behavior:reduced?'instant':'smooth'})}
+ finally{submitting=false;button.disabled=false;button.innerHTML='Отправить заказ <span aria-hidden="true">↗</span>';form.removeAttribute('aria-busy')}
+});
 $('#privacy-open').onclick=e=>openDialog($('#privacy-dialog'),e.target);
 $('#year').textContent=new Date().getFullYear();
 if(!reduced&&'IntersectionObserver'in window){document.documentElement.classList.add('js-motion');const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});$$('.reveal').forEach(el=>observer.observe(el))}

@@ -26,9 +26,9 @@ function order(cart,fields){
  const rows=['Заказ в Пиросмани',''];
  cart.forEach((l,i)=>{const item=get(l.id);rows.push((i+1)+'. '+item.name+' · '+item.variants[l.variant].weight+(l.labels.length?' · '+l.labels.join(', '):'')+' × '+l.qty+' — '+l.price*l.qty+' ₽'+(item.byWeight?' (предварительно)':''))});
  rows.push('','Блюда: '+total(cart)+' ₽','Доставка и стоимость весовых блюд — по подтверждению ресторана.','','Получение: '+(fields.delivery==='pickup'?'Самовывоз, Донецк, Харитонова, 3А':'Доставка'),'Имя: '+fields.name.trim(),'Телефон: '+fields.phone.trim());
- if(fields.delivery!=='pickup')rows.push('Адрес: '+fields.address.trim());
+ if(fields.delivery!=='pickup')rows.push('Район: '+String(fields.district||'').trim(),'Улица: '+String(fields.street||'').trim(),'Дом: '+String(fields.house||'').trim(),...(String(fields.apartment||'').trim()?['Квартира: '+String(fields.apartment).trim()]:[]));
  if(fields.comment.trim())rows.push('Комментарий: '+fields.comment.trim());
- rows.push('','Пожалуйста, подтвердите заказ, время, итоговую сумму и способ оплаты.');
+ rows.push('','Обратный звонок оператора на указанный телефон.');
  return rows.join('\n');
 }
 global.CartCore={get,line,restore,total,order,optionGroups};
