@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "veal-medallions",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-674f01a1-748e-442b-bdcc-c41c7cbef64a.png",
+    "target": "assets/veal-medallions.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square 1024x1024. Subject: Медальоны из телятины с овощами гриль.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "striploin",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-360fc95d-25f0-43c9-85cf-8348def28955.png",
+    "target": "assets/striploin.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square 1024x1024. Subject: Стейк Стриплойн.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "lamb-rack",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-cb84e822-afcb-4d59-97e9-9fdd70ff6813.png",
+    "target": "assets/lamb-rack.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square 1024x1024. Subject: Каре баранины.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "ribeye",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-adb095db-d22b-46e2-bc4a-f9d3abb46037.png",
+    "target": "assets/ribeye.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square 1024x1024. Subject: Стейк Рибай.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "pork-steak",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-f19586b8-d02b-47be-9665-fd1d134354a2.png",
+    "target": "assets/pork-steak.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square 1024x1024. Subject: Стейк свиной (шейная часть). Гарнир на выбор: картофель фри или по-селянски. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "pork-bone-steak",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-f48f6b61-f690-4699-b293-78ae2915624c.png",
+    "target": "assets/pork-bone-steak.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square 1024x1024. Subject: Стейк свиной на кости. Гарнир на выбор: картофель фри или по-селянски. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "chicken-steak",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-2bfa33f0-02bf-4b3e-8a90-29a200cc8088.png",
+    "target": "assets/chicken-steak.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Стейк из куриного филе. Гарнир на выбор: картофель фри или по-селянски. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "pork-knuckle",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-fca2a432-35de-42ce-87e4-4682be40faaa.png",
+    "target": "assets/pork-knuckle.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Рулька свиная. Подаётся с картофелем по-селянски, хреном, горчицей и сацебели. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "dorado",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-fe41e98b-0534-411a-ba3f-8d08014e9cad.png",
+    "target": "assets/dorado.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Дорадо на гриле.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "trout",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-04b7536b-c180-470f-86db-178f422f60bc.png",
+    "target": "assets/trout.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Форель.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "seafood-salad",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-c089b54b-3382-4e43-bbd7-40e924578a7c.png",
+    "target": "assets/seafood-salad.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Салат с морепродуктами. Королевская креветка, мидии, кальмары, осьминог, лосось, черри, перепелиное яйцо, микс салата и фирменный соус. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "crispy-eggplant-salad",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-024d96e0-9827-4816-b3cd-1771b19280c4.png",
+    "target": "assets/crispy-eggplant-salad.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Салат с хрустящими баклажанами. Хрустящий баклажан, сливочный сыр, помидор и микс зелени. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "salmon-caviar-salad",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-59b82f9e-ebf4-4049-b6d0-c94d3cd72bc6.png",
+    "target": "assets/salmon-caviar-salad.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Салат со слабосолёной сёмгой и икрой. Сёмга, икра, черри, болгарский перец, творожный сыр, красный лук, микс салата, песто и бальзамический соус. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "caesar-shrimp",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-402669aa-7c97-4284-a63e-c376fe14978e.png",
+    "target": "assets/caesar-shrimp.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Цезарь с королевскими креветками. Креветки, черри, перепелиное яйцо, пармезан, сухари, айсберг, микс салата и соус Цезарь. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "caesar-chicken",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-67d05bd6-56f4-48f1-97e6-2765309229f5.png",
+    "target": "assets/caesar-chicken.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Цезарь с куриным филе. Куриное филе, бекон, черри, перепелиное яйцо, пармезан, сухари, айсберг, микс салата и соус Цезарь. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "veal-salad",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-aebc29e9-508f-428c-bcf7-d119c72d8567.png",
+    "target": "assets/veal-salad.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Гриль-салат из телятины. Говяжья вырезка, баклажан, цукини, помидор, болгарский перец, шампиньоны, микс салата, соевый соус и чесночное масло. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "cucumber-salad",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-72d4d061-7976-456b-b0f3-af5c191772c2.png",
+    "target": "assets/cucumber-salad.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Салат с битым огурцом. Огурец, болгарский и острый перец, синий лук, лист салата, острый соус кимчи и оливковое масло. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "tbilisuri",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-a574999c-91e4-4f94-ba75-efb8ed967437.png",
+    "target": "assets/tbilisuri.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Тбилисури. Телятина, красная фасоль, грецкий орех, болгарский перец и микс салата. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "caprese",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-65a42457-d5a2-43c5-a603-562e57692f89.png",
+    "target": "assets/caprese.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Салат капрезе. Черри, мини-моцарелла, кедровый орех, маслины, лист салата и соус песто. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "caucasian-salad",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-0fd21ffb-f165-4e1c-bc46-740ac7c6ceb4.png",
+    "target": "assets/caucasian-salad.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Салат по-кавказски. Телятина, болгарский перец, помидор, огурец, перепелиное яйцо, микс салата и майонез. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "greek-salad",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-bad6a563-40cc-41c6-a6b0-52652a7c7007.png",
+    "target": "assets/greek-salad.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Греческий салат. Помидор, огурец, маслины, фета, болгарский перец, оливковое масло и бальзамический уксус. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "olives",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-e21aa64f-08cf-4e76-ad4a-be6dd56e0d20.png",
+    "target": "assets/olives.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Маслины / оливки.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "lemon-sugar",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-ec0a5ee8-7b35-43ba-b6b8-01df8229d17a.png",
+    "target": "assets/lemon-sugar.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Лимончик с сахаром.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "herring",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-850d9e0d-1f6a-43cf-a03e-7e95e9819c13.png",
+    "target": "assets/herring.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Филе сельди.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "fish-platter",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-cd91d7f7-e742-4b44-9786-7fe23b53cb0f.png",
+    "target": "assets/fish-platter.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Рыбная нарезка. Жареный угорь, масляная рыба и слабосолёная сёмга. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "duck-pate",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-32e3aff0-1806-42ea-8b77-9ee840a2ec17.png",
+    "target": "assets/duck-pate.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Паштет из утки.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "veal-tartare",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-e8221457-ce23-424f-91b4-b82e6f293b04.png",
+    "target": "assets/veal-tartare.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Тар-тар из телятины.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "veal-carpaccio",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-5e85b0aa-ce3f-481b-a89c-5df3fc83cf8a.png",
+    "target": "assets/veal-carpaccio.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Карпаччо из телятины.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "salmon-carpaccio",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-9ca2d70c-88f1-4279-af7c-5b6f93adf6c1.png",
+    "target": "assets/salmon-carpaccio.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Карпаччо из сёмги.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "salted-salmon",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-d3c960d5-f963-489e-a47d-18a2508e3687.png",
+    "target": "assets/salted-salmon.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Сёмга собственного посола.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "eggplant-cheese",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-c8077bbc-c890-4488-880e-9888e5e916a0.png",
+    "target": "assets/eggplant-cheese.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Рулетики из баклажан с сыром и помидорами.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "satsivi",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-9454288a-8f7f-4448-a749-93f00427866d.png",
+    "target": "assets/satsivi.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Сациви.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "ajapsandali",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-64f83db6-110b-4379-9eaa-d37805d6b633.png",
+    "target": "assets/ajapsandali.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Аджапсандали. Запечённые баклажаны, болгарский перец, свежие томаты, лук, чеснок, кинза и базилик. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "salmon-crepes",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-f3d09b69-25f8-4254-82fc-0e2c39ff2c0f.png",
+    "target": "assets/salmon-crepes.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Блинчики со сливочным сыром и сёмгой.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "pickles",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-1da11e2f-fca9-447c-82a8-e7ed3c4fdcf7.png",
+    "target": "assets/pickles.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Ассорти разносолов.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "salted-cucumbers",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-1a92e918-b102-4a84-aa2a-20920956e0b8.png",
+    "target": "assets/salted-cucumbers.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Малосольные огурчики.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "pickled-mushrooms",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-2c561d30-ce98-4a13-a4c3-925255a875da.png",
+    "target": "assets/pickled-mushrooms.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Маринованные грибочки.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "fresh-vegetables",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-87034fb1-7a78-4da4-934b-e47e2fc04e08.png",
+    "target": "assets/fresh-vegetables.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Ассорти овощное.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "herbs",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-bfe9a032-a6ac-4c0e-8255-a572fb5ff643.png",
+    "target": "assets/herbs.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Ассорти из зелени.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "sausage-platter",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-c4ad363b-145d-408b-809e-f18ba5cb9477.png",
+    "target": "assets/sausage-platter.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Ассорти колбасное.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "meat-platter",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-8ea3f626-fe67-4a9c-bf43-c26a9f6448f8.png",
+    "target": "assets/meat-platter.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Мясная доска собственного приготовления. Буженина, куриный рулет и ростбиф. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "beef-tongue",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-3a752ada-06e8-4ad5-957c-2c3764916155.png",
+    "target": "assets/beef-tongue.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Язык отварной с хреном.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "mahan",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-39a06244-2068-4dfb-ace0-adc5f9de85f3.png",
+    "target": "assets/mahan.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Махан.  Thin dark burgundy slices of dry-cured horsemeat sausage with visible white fat marbling. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "basturma",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-20395472-afff-43fe-94a0-49bee5a7dd25.png",
+    "target": "assets/basturma.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Бастурма.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "jamon",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-aaa43192-60d3-4547-86f9-e52d17648121.png",
+    "target": "assets/jamon.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Хамон.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "kurhan",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-7a1c7e47-65eb-4157-a66b-983b5d8ccef0.png",
+    "target": "assets/kurhan.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Курхан.  Thin slices of dry-cured chicken sausage with a pale pink interior and white fat flecks. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "salo",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-ca1da4b5-56e1-4733-acaa-537b580f5585.png",
+    "target": "assets/salo.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Домашнее сало собственного приготовления.  Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "cheese-platter",
+    "source": "01a235bc-0598-7371-b9a5-fa06c687288f/exec-2f5c0037-3db8-4413-b8d6-d468b7685d34.png",
+    "target": "assets/cheese-platter.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Photorealistic premium editorial restaurant menu food photograph, square. Subject: Сырное плато. Пармезан, маасдам и голландский сыр. Подаётся с мёдом. Authentic appetizing presentation of this exact dish, appropriate portion, dark matte ceramic plate on charcoal black #171713 tabletop, dramatic warm side lighting, natural textures and rich food color, minimal relevant herb garnish, three-quarter slightly overhead camera, dish centered with entire plate visible and margin. Georgian restaurant menu catalog, cohesive refined photography, no text, no logo, no collage, no hands."
+  },
+  {
+    "id": "georgian-cheese",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-f792b15f-c9e6-4883-aed0-720caab69778.png",
+    "target": "assets/georgian-cheese.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Ассорти грузинских сыров с зеленью.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "fruit-platter",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-f26a1eab-5f60-42a7-abc1-3207655c9363.png",
+    "target": "assets/fruit-platter.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Фруктовая тарелка.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "julienne",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-08827bdc-6f20-4c2d-a5f5-983110b55a77.png",
+    "target": "assets/julienne.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Жульен в булочке.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "buffalo-wings",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-4e97c3d3-7066-4808-ba19-427d065d0aa6.png",
+    "target": "assets/buffalo-wings.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Крылышки Baffalo.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "bbq-wings",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-2d90ebec-ba5a-4cf0-8d73-60a92e09c640.png",
+    "target": "assets/bbq-wings.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Крылышки BBQ.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "chili-wings",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-871277dd-0d8f-443c-9bda-35877121f31f.png",
+    "target": "assets/chili-wings.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Крылышки в остром соусе чили.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "honey-ribs",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-d3e49f52-1b2e-4517-9937-85a75bced635.png",
+    "target": "assets/honey-ribs.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Рёбрышки в медово-горчичном соусе. Подаются с картофелем по-селянски. Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "bbq-ribs",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-b52b23c1-f98e-4a3c-aa47-026c5f08d97a.png",
+    "target": "assets/bbq-ribs.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Рёбрышки BBQ. Подаются с картофелем по-селянски. Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "chili-ribs",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-ad6e8cd1-7880-489c-8c48-924fe61cf24a.png",
+    "target": "assets/chili-ribs.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Рёбрышки чили. Подаются с картофелем по-селянски. Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "creamy-shrimp",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-c660ec7f-eaa4-475f-a3ed-b3fb36b69548.png",
+    "target": "assets/creamy-shrimp.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Тигровые креветки в сливочном соусе.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "tempura-shrimp",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-30d7601f-b384-4e31-89d1-ae13e2f3d1b7.png",
+    "target": "assets/tempura-shrimp.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Креветка темпура.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "fish-soup",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-52ddf49e-7549-4e44-8fd1-6e02b87733f4.png",
+    "target": "assets/fish-soup.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Уха из трёх рыб.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "solyanka",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-2c312d44-18f9-4f28-8a2a-2b0798e8c1e6.png",
+    "target": "assets/solyanka.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Солянка.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "okroshka",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-08bbe8ed-2bec-484f-8479-bb427625707a.png",
+    "target": "assets/okroshka.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Окрошка.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "borscht",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-7f14ec22-64a2-4ef4-85c1-85299b155c1c.png",
+    "target": "assets/borscht.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Борщ.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "chicken-broth",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-028cffac-86c2-4956-b2ad-d94fd8a6cf33.png",
+    "target": "assets/chicken-broth.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Куриный бульон с сухариками.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "fries",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-bca8b2ad-5c55-49e1-a9f8-b8afd06d1a6e.png",
+    "target": "assets/fries.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Картофель фри.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "potato-wedges",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-a1df016e-49fa-4701-bac9-664865452ce4.png",
+    "target": "assets/potato-wedges.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Картофель по-селянски.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "potatoes-mushrooms",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-f9bf8230-f2d9-40d3-8ab7-6d087e429c1a.png",
+    "target": "assets/potatoes-mushrooms.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Картофель жареный с грибами.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "mashed-potatoes",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-b5df4bc0-e122-4af6-97a6-5323a32ef447.png",
+    "target": "assets/mashed-potatoes.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Пюре картофельное.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "boiled-potatoes",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-7547e81f-4a30-4b84-9ad9-ea32c27d2558.png",
+    "target": "assets/boiled-potatoes.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Отварной картофель с зеленью.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "grilled-potatoes",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-7c5b49f6-2e61-4c07-918f-676a7c9a16ac.png",
+    "target": "assets/grilled-potatoes.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Картофель на мангале с салом.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "georgian-bread",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-1230f912-2256-433f-89de-433d7b40c27a.png",
+    "target": "assets/georgian-bread.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Грузинский лаваш.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "armenian-bread",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-8a5b2776-c6bb-4837-bc55-d5eb5d2aed21.png",
+    "target": "assets/armenian-bread.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Армянский лаваш.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "mchadi",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-88d94f5a-5b19-4024-9923-16e313a118dd.png",
+    "target": "assets/mchadi.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Мчади.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "beer-shrimp",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-5b4008c3-c312-4f07-9360-91d5f073bbb2.png",
+    "target": "assets/beer-shrimp.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Креветки отварные или жареные.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "onion-rings",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-e48372da-cb88-4fa6-ad62-22660f581cb0.png",
+    "target": "assets/onion-rings.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Луковые кольца.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "calamari",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-6793ed4b-d0c3-484e-92c2-cc74cbfad4fe.png",
+    "target": "assets/calamari.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Кальмары темпура.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "nuggets",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-5c1f3018-265a-4af3-b80b-6a12a71ad122.png",
+    "target": "assets/nuggets.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Куриные наггетсы.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "cheese-sticks",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-f838e4ac-34e3-4c3e-bdb6-f9fca3b2c49d.png",
+    "target": "assets/cheese-sticks.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Сырные палочки.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "rye-croutons",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-d49e44fc-78f9-43a1-99d4-82ac540ff41c.png",
+    "target": "assets/rye-croutons.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Ржаные сухарики.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "pistachios",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-b8034420-4edc-4840-9931-bb8adf68a577.png",
+    "target": "assets/pistachios.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Фисташки.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "ice-cream",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-e8fe0c5b-6d0b-4119-a0e2-d092aec38076.png",
+    "target": "assets/ice-cream.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Мороженое с топпингом в ассортименте.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "fruit-ice-cream",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-bccbf2cc-e166-4b05-be8e-df9e3dd3dd4e.png",
+    "target": "assets/fruit-ice-cream.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Мороженое с фруктами.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "strudel",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-edeff90f-bed2-4c7b-bb0b-1a4c0b327576.png",
+    "target": "assets/strudel.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Штрудель яблочный или вишнёвый.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "napoleon",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-894f0b30-cab6-4ec2-8856-a446b557366e.png",
+    "target": "assets/napoleon.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Наполеон.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "sweet-crepes",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-246bd3f5-f98c-4487-82a8-6526c33eaf55.png",
+    "target": "assets/sweet-crepes.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Блины со сгущёнкой и сметаной.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "syrniki",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-a06e3779-aeef-4872-b22d-b9eb5a7df325.png",
+    "target": "assets/syrniki.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Сырники. Соус на выбор: сметана, мёд, джем. Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "chocolate",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-78f2fd02-a619-430b-a831-e14c3a5a1f86.png",
+    "target": "assets/chocolate.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Шоколад в ассортименте.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "tkemali",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-dbafb1f3-f4f1-42e0-bf4a-c448bb47b75b.png",
+    "target": "assets/tkemali.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Ткемали.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "satsebeli",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-3e079448-9436-496e-b768-d2577abcaed4.png",
+    "target": "assets/satsebeli.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Сацебели.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "matsoni",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-72127dc9-b547-4441-a36c-baa7390bc8aa.png",
+    "target": "assets/matsoni.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Мацони.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "cheese-sauce",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-04071062-3e42-4522-a622-b782b6d36f07.png",
+    "target": "assets/cheese-sauce.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Сырный соус.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "bbq-sauce",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-020beec2-2d96-41f4-a435-7249bea332ab.png",
+    "target": "assets/bbq-sauce.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: BBQ.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "adjika",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-acaf4046-1234-4261-8536-129a22ffc8fa.png",
+    "target": "assets/adjika.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Аджика.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "garlic-sauce",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-e8cf1ec6-08f9-478c-9571-a9d59852638f.png",
+    "target": "assets/garlic-sauce.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Чесночный соус.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "ketchup",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-142e1882-4b1c-412c-be5f-fb9ddd1c0f42.png",
+    "target": "assets/ketchup.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Кетчуп.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "mustard",
+    "source": "01a235bc-2f16-77d1-89fc-61480bc2fb1c/exec-49a892d2-26cf-49eb-85a6-f58b56777228.png",
+    "target": "assets/mustard.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: photorealistic-natural. Premium Georgian restaurant menu food photography, square photograph. Subject: Хрен, горчица русская или французская.  Authentic appetizing presentation of this exact dish only, centered on matte dark ceramic tableware against charcoal #171713 background, warm directional side lighting, delicate shadows, restaurant editorial quality, close three-quarter angle. Food occupies 75% of the frame. Natural rich colors, detailed realistic texture, elegant minimal styling. No text, no labels, no logos, no watermark, no collage, no hands."
+  },
+  {
+    "id": "khachapuri-adjarian",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-697a39f5-7d1d-4311-825d-ced31b0f2076.png",
+    "target": "assets/khachapuri-adjarian.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: product-mockup. Asset type: premium Georgian restaurant delivery menu photograph, square 1024x1024. Subject: Adjarian khachapuri, traditional Georgian boat-shaped golden blistered bread filled with melted sulguni cheese, intact bright orange egg yolk and a small melting butter cube. Warm directional studio sidelight, realistic appetizing texture, charcoal-black matte ceramic plate on dark charcoal #171713 stone backdrop, close-up three-quarter overhead angle, dish centered fully visible with breathing room, elegant restrained styling, premium editorial food photography, photorealistic. No lettering, no logo, no watermarks, no cutlery, no hands."
+  },
+  {
+    "id": "khachapuri-round",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-a101bd37-365d-402f-a5a4-c29ec4b5d9d1.png",
+    "target": "assets/khachapuri-round.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: product-mockup. Asset type: premium Georgian restaurant delivery menu photograph, square 1024x1024. Subject: Imeretian khachapuri, round Georgian golden cheese-filled bread, one triangular wedge slightly pulled out revealing melted cheese. Warm directional studio sidelight, realistic appetizing texture, charcoal-black matte ceramic plate on dark charcoal #171713 stone backdrop, close-up three-quarter overhead angle, dish centered fully visible with breathing room, elegant restrained styling, premium editorial food photography, photorealistic. No lettering, no logo, no watermarks, no cutlery, no hands."
+  },
+  {
+    "id": "khinkali",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-be90df9b-eeb8-4f81-93c8-f172a912ac63.png",
+    "target": "assets/khinkali.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: product-mockup. Asset type: premium Georgian restaurant delivery menu photograph, square 1024x1024. Subject: Six authentic Georgian khinkali dumplings with precise pleated dough tops, steaming ivory dough, black pepper, one cut open to reveal juicy beef filling. Warm directional studio sidelight, realistic appetizing texture, charcoal-black matte ceramic plate on dark charcoal #171713 stone backdrop, close-up three-quarter overhead angle, dish centered fully visible with breathing room, elegant restrained styling, premium editorial food photography, photorealistic. No lettering, no logo, no watermarks, no cutlery, no hands."
+  },
+  {
+    "id": "lamb-kebab",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-194754e7-f3f2-4edf-ab09-c02e0c44bd14.png",
+    "target": "assets/lamb-kebab.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: product-mockup. Asset type: premium Georgian restaurant delivery menu photograph, square 1024x1024. Subject: Two Georgian lamb lula kebabs, succulent char-grilled minced lamb formed long around metal skewers, thin red onion, cilantro, small lavash underneath. Warm directional studio sidelight, realistic appetizing texture, charcoal-black matte ceramic plate on dark charcoal #171713 stone backdrop, close-up three-quarter overhead angle, dish centered fully visible with breathing room, elegant restrained styling, premium editorial food photography, photorealistic. No lettering, no logo, no watermarks, no cutlery, no hands."
+  },
+  {
+    "id": "pork-skewer",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-ce2fee3e-d1cf-4b1a-8049-366a07e8a418.png",
+    "target": "assets/pork-skewer.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: product-mockup. Asset type: premium Georgian restaurant delivery menu photograph, square 1024x1024. Subject: Georgian pork neck shashlik, two metal skewers of juicy thick pork cubes with deep caramelized edges, red onion rings and cilantro. Warm directional studio sidelight, realistic appetizing texture, charcoal-black matte ceramic plate on dark charcoal #171713 stone backdrop, close-up three-quarter overhead angle, dish centered fully visible with breathing room, elegant restrained styling, premium editorial food photography, photorealistic. No lettering, no logo, no watermarks, no cutlery, no hands."
+  },
+  {
+    "id": "chicken-skewer",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-20497edb-0dc4-4d23-a3bc-e86f76187b1b.png",
+    "target": "assets/chicken-skewer.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Use case: product-mockup. Asset type: premium Georgian restaurant delivery menu photograph, square 1024x1024. Subject: Georgian chicken breast shashlik, two metal skewers of tender golden juicy chicken chunks with subtle charcoal marks, lemon wedge and cilantro. Warm directional studio sidelight, realistic appetizing texture, charcoal-black matte ceramic plate on dark charcoal #171713 stone backdrop, close-up three-quarter overhead angle, dish centered fully visible with breathing room, elegant restrained styling, premium editorial food photography, photorealistic. No lettering, no logo, no watermarks, no cutlery, no hands."
+  },
+  {
+    "id": "veal-skewer",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-95fee1f4-6294-404b-93dc-03a76dcb861b.png",
+    "target": "assets/veal-skewer.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian veal tenderloin shashlik, two metal skewers of succulent grilled veal cubes, charred edges, a few red onion rings. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "lamb-skewer",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-67ca8580-e8b5-4b6f-83f7-603bc2158d22.png",
+    "target": "assets/lamb-skewer.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian lamb shashlik, two metal skewers of juicy cubed lamb meat and small glistening fat pieces with deep caramelized edges, cilantro. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "veal-kebab",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-e1ab1998-8521-4719-a947-2f99fa89129b.png",
+    "target": "assets/veal-kebab.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Two grilled Georgian veal lula kebabs, hand formed ground veal in long ridged cylinders on metal skewers with lavash and parsley. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "mixed-kebab",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-3af0e31c-f14c-44cc-8a58-c30ff131882e.png",
+    "target": "assets/mixed-kebab.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Two grilled Georgian pork and beef lula kebabs, juicy dark brown minced meat in ridged long shapes on metal skewers with thin red onion. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "chicken-kebab",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-0ae6fe3b-17bd-4e91-a2ab-a42501eecf05.png",
+    "target": "assets/chicken-kebab.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Two golden chicken lula kebabs, minced chicken hand formed into long ridged cylinders on skewers, charred golden exterior, cilantro. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "chicken-cheese-kebab",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-e5550250-589f-48f1-a698-2edd23d859fd.png",
+    "target": "assets/chicken-cheese-kebab.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Two juicy golden chicken lula kebabs with cheese filling, one cut to expose a creamy melted cheese center, on skewers, subtle herbs. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "fish-kebab",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-d9333d62-9112-4286-abe8-3f35b92f22fa.png",
+    "target": "assets/fish-kebab.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Two golden fish lula kebabs, minced fish with herbs formed into long cylinders on metal skewers, delicate char marks, lemon wedge. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "pork-bone-grill",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-dcd69e4d-a18a-466b-92d8-2103c785001f.png",
+    "target": "assets/pork-bone-grill.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. A juicy charcoal grilled pork chop on its bone with crispy roasted potato wedges, herbs, glistening browned crust. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "pork-ribs",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-b85221e3-1db9-4e9f-9b5b-23b460375376.png",
+    "target": "assets/pork-ribs.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Succulent charcoal grilled pork ribs cut into a small rack, glistening browned crust with grill marks, a few red onion rings. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "liver-grill",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-1d51de23-dc09-48d1-8438-ad4e7bb7f43f.png",
+    "target": "assets/liver-grill.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian beef liver wrapped in caul fat and grilled on skewers, tender dark chunks with thin golden lattice of crisp fat, cilantro and onion. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "chicken-thigh",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-8d8cd974-d7eb-499d-8b70-97266a6a3e86.png",
+    "target": "assets/chicken-thigh.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Two juicy bone-in grilled chicken thighs with golden crisp skin and deep charcoal marks, thyme and red onion. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "chicken-wings",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-67e1b29b-223d-4703-8767-635a0b5faee1.png",
+    "target": "assets/chicken-wings.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Five grilled chicken wings with golden crisp skin and subtle black charcoal marks, cilantro and red onion. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "grilled-shrimp",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-e10d6770-13a2-4a72-931c-6e7bcf2d25f9.png",
+    "target": "assets/grilled-shrimp.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Six large grilled prawns with orange shells, lightly charred, lemon wedge, parsley. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "mackerel",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-bcc693f7-36a0-4266-ac1b-2add01d0c331.png",
+    "target": "assets/mackerel.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. One whole grilled mackerel with silvery golden skin and diagonal scored grill marks, lemon and herbs. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "quails",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-28b94ba2-ce97-405d-80cf-e31ab68ddb78.png",
+    "target": "assets/quails.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Two small whole butterflied grilled quails, golden brown crisp skin and charred edges, a few herbs. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "grilled-mushrooms",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-ec311078-0f2d-4201-ad7b-d92e80e9c3e5.png",
+    "target": "assets/grilled-mushrooms.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. A serving of whole grilled champignon mushrooms with browned caps and charcoal marks, thyme. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "grilled-eggplant",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-d4357ea7-205d-4b58-8469-f866d00830ca.png",
+    "target": "assets/grilled-eggplant.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Grilled eggplant slices with distinct grill marks and tender creamy centers, parsley. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "grilled-zucchini",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-10146edb-2a4e-460a-9016-a3475407556c.png",
+    "target": "assets/grilled-zucchini.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Grilled zucchini slices with distinct charcoal marks and juicy pale green centers, herbs. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "grilled-pepper",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-2d33a48b-2fef-4575-b318-c695fd128a05.png",
+    "target": "assets/grilled-pepper.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Grilled sweet red yellow and green bell pepper quarters, glossy tender flesh and charcoal blistered skins, parsley. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "grilled-tomato",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-3d0f6d58-2fdc-4b51-b3f9-8c786d669df9.png",
+    "target": "assets/grilled-tomato.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Whole and halved charcoal-grilled ripe red tomatoes with blistered skin and herbs. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "adjarian-bacon",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-d5a1bdbe-0485-43f8-aa43-a8a6c905501e.png",
+    "target": "assets/adjarian-bacon.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Adjarian khachapuri, golden boat-shaped Georgian bread filled with melted sulguni cheese, egg yolk and crispy bacon pieces. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "khachapuri-megrelian",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-5765b71b-e8df-46b4-a7c0-6a8e54c085aa.png",
+    "target": "assets/khachapuri-megrelian.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Megrelian khachapuri, round Georgian cheese-filled bread with generous layer of extra melted sulguni browned on top, triangular slices. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "khachapuri-bacon",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-2b37bcf0-dce7-4d25-89e9-4733799e7524.png",
+    "target": "assets/khachapuri-bacon.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Round Georgian khachapuri bread filled with melted cheese and bacon, golden crust, one slice pulled out revealing pink bacon and cheese. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "khachapuri-spinach",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-f731a4ba-3acd-437e-a3d4-551afe0adc1f.png",
+    "target": "assets/khachapuri-spinach.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Round Georgian khachapuri bread filled with cheese and spinach, golden crust, one wedge removed showing rich green spinach and creamy cheese interior. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "khachapuri-royal",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-916b2bef-2cf0-4309-8833-05b3c81d632d.png",
+    "target": "assets/khachapuri-royal.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Royal Georgian khachapuri, generous round golden cheese pie topped with six large melted sulguni cheese wedges on its browned cheese crust. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "khachapuri-grill",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-f849b488-049a-4b31-a7bf-75c472be6c8f.png",
+    "target": "assets/khachapuri-grill.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian khachapuri on a skewer, sulguni cheese wrapped in flaky puff pastry around a metal skewer and roasted over charcoal, golden flaky spiral crust. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "kubdari",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-11200aba-e64f-4465-8a61-c0d81c01cc34.png",
+    "target": "assets/kubdari.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian kubdari, round baked meat-filled bread pie with golden crust, one wedge removed showing chopped seasoned beef and pork filling. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "cheese-pastry",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-5ab7eed4-0f6c-4dcb-9822-5c507f1af2f5.png",
+    "target": "assets/cheese-pastry.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian square envelope-shaped puff pastry cheese pie, golden flaky layers, one corner cut open showing melted white cheese. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "meat-pastry",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-b8234600-8e9a-4ee1-9110-752ccd84d12c.png",
+    "target": "assets/meat-pastry.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Golden puff pastry pie with seasoned minced meat, flaky square pastry with a cut section showing meat filling. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "achma",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-d65efafd-7b2a-4477-843c-12f1fd059581.png",
+    "target": "assets/achma.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. A thick square portion of Georgian achma cheese pastry, many delicate layered sheets of dough and cheese, lightly golden baked top. Centered entire serving on matte charcoal ceramic plate and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "khinkali-beef",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-d9614ebe-3dfa-4d44-bb11-c51b5f37d7c3.png",
+    "target": "assets/khinkali-beef.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Five steamed Georgian khinkali dumplings with precise pleated tops, one opened showing juicy beef filling and broth, black pepper. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "khinkali-lamb",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-bb941181-89cf-4fc7-94e9-2a18db868d10.png",
+    "target": "assets/khinkali-lamb.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Five authentic Georgian khinkali dumplings with gathered pleated dough tops, one opened showing juicy minced lamb and herbs. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "khinkali-cheese",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-28994002-f573-4a89-889c-4e288cafd270.png",
+    "target": "assets/khinkali-cheese.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Five steamed Georgian khinkali dumplings with fine pleated tops, one opened showing soft melted white sulguni cheese filling, no meat. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "chashushuli",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-d25240bc-558e-4ef7-a201-a6b2a08dde6f.png",
+    "target": "assets/chashushuli.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian chashushuli veal stew, tender veal chunks in rich red tomato sauce with onion, cilantro and pomegranate seeds, shallow dark earthenware ketsi. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "chashushuli-pork",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-520f123f-5ad7-4cf6-b6d7-b17a89537a7b.png",
+    "target": "assets/chashushuli-pork.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian chashushuli pork stew, tender juicy pork pieces in red tomato sauce, sliced onion, cilantro and pomegranate garnish in dark earthenware ketsi. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "ojakhuri-veal",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-176b57b9-15a8-40d3-91e1-35fd4e178e2e.png",
+    "target": "assets/ojakhuri-veal.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian ojakhuri with browned veal chunks and crispy fried potato wedges, bell pepper, tomato wedges, red onions and cilantro, served in dark earthenware ketsi. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "ojakhuri-pork",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-6eff6407-0f51-4dc2-aeca-7dbc87c3779a.png",
+    "target": "assets/ojakhuri-pork.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian ojakhuri with juicy browned pork chunks, crispy fried potato wedges, bell pepper, red onions and cilantro, served in dark earthenware ketsi. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "mushrooms-cheese",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-a735ff3a-b66d-4f75-b943-61df701d087e.png",
+    "target": "assets/mushrooms-cheese.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Whole champignon mushroom caps filled and baked with bubbling browned sulguni cheese, arranged in a dark earthenware ketsi, tiny pomegranate garnish. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "suluguni-tomato",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-aab0d62d-e3b1-4513-be7c-02b851fdaa26.png",
+    "target": "assets/suluguni-tomato.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian sulguni cheese baked in a shallow earthenware ketsi with ripe red tomatoes, bubbling golden browned cheese and fresh herbs. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "kupaty",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-28240190-364a-4c4d-82eb-7e97af9c369e.png",
+    "target": "assets/kupaty.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Three traditional Georgian pork and beef kupaty sausages in natural casings, richly browned juicy grilled links, red onion and cilantro. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "chicken-tapaka",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-dabfa82c-098a-41c9-8591-fe016c58371c.png",
+    "target": "assets/chicken-tapaka.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Whole small butterflied chicken tapaka, pressed flat and pan fried until deeply golden crisp skin, garlic and herbs. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "dolma",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-c5e013df-6941-41a1-a15d-2156cf944824.png",
+    "target": "assets/dolma.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Six neat grape leaf dolma rolls filled with beef rice cilantro and Georgian spices, glossy olive green leaves, small ramekin of white garlic sauce. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "kuchmachi",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-bd155901-8cf0-4eb0-8541-ce30a74e8503.png",
+    "target": "assets/kuchmachi.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian kuchmachi, small browned pieces of beef offal and pork belly with tomato, Georgian spices, red onion rings, cilantro and pomegranate seeds, dark earthenware bowl. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "lobio",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-4646cebf-480e-446d-8ab7-651ade8d79f5.png",
+    "target": "assets/lobio.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian lobio, slow cooked red kidney beans with fried onion and Georgian spices, thick rustic bean stew with cilantro in a dark earthenware bowl. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "chkmeruli",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-d6ee33e6-27d9-4df6-82d2-5dc6d6e6f55d.png",
+    "target": "assets/chkmeruli.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian chkmeruli, golden fried chicken pieces simmered in rich white milk and garlic sauce, garlic slices and cilantro, dark earthenware ketsi. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "kharcho",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-575deeb4-fc33-4a3a-98e7-e4bf5daa0dd0.png",
+    "target": "assets/kharcho.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian kharcho soup, rich red-brown beef soup with rice and herbs, chunks of tender beef, cilantro, served in a dark ceramic bowl. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "georgian-salad",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-e7beaa77-3c0b-4b64-b0c6-d71d7f57594f.png",
+    "target": "assets/georgian-salad.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian salad of cucumber, ripe tomato, bell pepper, red onion and mixed lettuce with creamy walnut dressing, fresh cilantro. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "eggplant-rolls",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-f7d379bd-b589-4c37-afc7-a79050c29c61.png",
+    "target": "assets/eggplant-rolls.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. Georgian badrijani nigvzit, four grilled eggplant rolls filled with creamy walnut and garlic paste, pomegranate seeds and cilantro garnish. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "salmon-steak",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-73cc7439-23b3-4b8f-abc7-77ccc378e2fc.png",
+    "target": "assets/salmon-steak.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. A juicy grilled salmon steak cross-section with golden seared surface and coral-pink flaky flesh, lemon wedge and dill. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "cheesecake",
+    "source": "01a235b8-4420-7442-a515-8331f6c31f1e/exec-45acdda0-d258-4619-9241-fa566549ccb9.png",
+    "target": "assets/cheesecake.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium Georgian delivery menu square food photo. A single elegant triangular slice of classic baked vanilla cheesecake, smooth ivory filling and golden biscuit crust, restrained berry garnish. Centered entire serving on matte charcoal ceramic tableware and dark charcoal #171713 stone backdrop, warm studio side light, mouthwatering photorealistic texture, three-quarter overhead angle, restrained styling, no text, logo, watermark, hands or cutlery."
+  },
+  {
+    "id": "hero-lamb",
+    "source": "01a235b5-d56a-7743-a167-528c06865960/exec-a5a4be2c-da13-41c5-80ef-959e57e5efc5.png",
+    "target": "assets/hero-lamb.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium photorealistic Georgian restaurant website hero food photograph, wide 3:2 landscape. One dramatic long metal shashlik skewer threaded with juicy grilled boneless lamb chunks, rich browned lean lamb and slightly crisp edges. Skewer travels diagonal lower left to upper right, occupies central right 75 percent of image; at least seven large delicious irregular meat pieces. Almost-black charcoal #131511 seamless background with faint wisps of smoke and subtle orange ember glow near lower right. Warm orange side rim light highlights natural juicy food texture. Left quarter mostly dark negative space. No plate, no tabletop, no text, no hands, no logos, no collages, no additional skewers. Cinematic expensive food advertising photo, realistic appetizing meat."
+  },
+  {
+    "id": "hero-pork",
+    "source": "01a235b5-d56a-7743-a167-528c06865960/exec-e63d46a2-1b9e-4144-8a95-d3edc0aab3eb.png",
+    "target": "assets/hero-pork.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium photorealistic Georgian restaurant website hero food photograph, wide 3:2 landscape. One dramatic long metal shashlik skewer threaded with juicy grilled pork neck chunks with marbling, caramelized golden-brown edges and succulent interior. Skewer travels diagonal lower left to upper right, occupies central right 75 percent of image; at least seven large delicious irregular meat pieces. Almost-black charcoal #131511 seamless background with faint wisps of smoke and subtle orange ember glow near lower right. Warm orange side rim light highlights natural juicy food texture. Left quarter mostly dark negative space. No plate, no tabletop, no text, no hands, no logos, no collages, no additional skewers. Cinematic expensive food advertising photo, realistic appetizing meat."
+  },
+  {
+    "id": "hero-chicken",
+    "source": "01a235b5-d56a-7743-a167-528c06865960/exec-bf732515-65a2-417e-bce5-e476789167a8.png",
+    "target": "assets/hero-chicken.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Premium photorealistic Georgian restaurant website hero food photograph, wide 3:2 landscape. One dramatic long metal shashlik skewer threaded with golden grilled chicken breast chunks with warm saffron colored marinade and dark char stripes. Skewer travels diagonal lower left to upper right, occupies central right 75 percent of image; at least seven large delicious irregular meat pieces. Almost-black charcoal #131511 seamless background with faint wisps of smoke and subtle orange ember glow near lower right. Warm orange side rim light highlights natural juicy food texture. Left quarter mostly dark negative space. No plate, no tabletop, no text, no hands, no logos, no collages, no additional skewers. Cinematic expensive food advertising photo, realistic appetizing meat."
+  },
+  {
+    "id": "hero",
+    "source": "01a235b5-d56a-7743-a167-528c06865960/exec-54ecb6da-07a1-44b6-9c80-a825c592dbd2.png",
+    "target": "assets/hero.webp",
+    "generator": "built-in image_gen",
+    "transparent_background": false,
+    "prompt": "Create a premium editorial food photograph for a Georgian restaurant delivery website hero. A dramatic close-up of three long metal shashlik skewers with juicy grilled lamb chunks, pork neck pieces and golden chicken breast, arranged diagonally from lower left to upper right in a dark charcoal space. Embers gently glow below, subtle beautiful smoke, sprigs of fresh cilantro, roasted red pepper, scattered coarse salt. Food dominates center-right, edges fall into pure almost-black charcoal #11120f. Beautiful hot orange rim light from grill on right, soft warm directional studio lighting. Authentic realistic meat texture with appetizing char marks, glossy natural juices, commercial food styling, very high-end restaurant photography. Wide landscape 3:2, dark negative space on left quarter, no text, no logos, no collage, no hands. Avoid plates, wooden background, excessive fire, artificial-looking meat."
+  }
+]

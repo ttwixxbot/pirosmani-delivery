@@ -1,0 +1,23 @@
+[
+  {
+    "asset": "docs/assets/cutout-lamb.webp",
+    "prompt": "Use case: product-mockup. Asset type: transparent photorealistic food cutout for interactive layered website animation. Subject: one large succulent grilled boneless lamb shashlik chunk, dark mahogany browned exterior with subtle black char marks, rich reddish brown lean meat and a small glossy fat edge. A SINGLE isolated irregular chunky piece of cooked shashlik meat, approximately cube-shaped with appetizing organic rounded edges, viewed at a three-quarter angle. The meat should fill about 75 percent of square canvas, centered. Rich natural texture, tiny glistening juices, premium realistic food photography. Warm studio key light from upper left and very subtle orange rim on right. TRUE TRANSPARENT BACKGROUND, clean natural alpha edges. No plate, no tabletop, no skewer, no garnish, no herbs, no lemon, no smoke, no fire, no cast shadow outside meat, no typography, no frames, no collage. This object will be positioned on a separate horizontal metal skewer in CSS, so keep meat facing camera and its long axis roughly horizontal.",
+    "source": "exec-10e5b490-55c4-43a0-abc3-0244c357efcf.png",
+    "generator": "image_gen.imagegen",
+    "transparent_background": true
+  },
+  {
+    "asset": "docs/assets/cutout-pork.webp",
+    "prompt": "Use case: product-mockup. Asset type: transparent photorealistic food cutout for interactive layered website animation. Subject: one large juicy grilled pork neck shashlik chunk, caramelized amber-brown crust, natural visible marbling of rendered fat, succulent irregular pork texture. A SINGLE isolated irregular chunky piece of cooked shashlik meat, approximately cube-shaped with appetizing organic rounded edges, viewed at a three-quarter angle. The meat should fill about 75 percent of square canvas, centered. Rich natural texture, tiny glistening juices, premium realistic food photography. Warm studio key light from upper left and very subtle orange rim on right. TRUE TRANSPARENT BACKGROUND, clean natural alpha edges. No plate, no tabletop, no skewer, no garnish, no herbs, no lemon, no smoke, no fire, no cast shadow outside meat, no typography, no frames, no collage. This object will be positioned on a separate horizontal metal skewer in CSS, so keep meat facing camera and its long axis roughly horizontal.",
+    "source": "exec-dbd46ab2-2abf-4192-b0e5-f19cbdbf3038.png",
+    "generator": "image_gen.imagegen",
+    "transparent_background": true
+  },
+  {
+    "asset": "docs/assets/cutout-chicken.webp",
+    "prompt": "Use case: product-mockup. Asset type: transparent photorealistic food cutout for interactive layered website animation. Subject: one large golden grilled chicken breast shashlik chunk, bright golden honey-colored exterior with tasteful brown char lines, recognizable tender white chicken breast structure. A SINGLE isolated irregular chunky piece of cooked shashlik meat, approximately cube-shaped with appetizing organic rounded edges, viewed at a three-quarter angle. The meat should fill about 75 percent of square canvas, centered. Rich natural texture, tiny glistening juices, premium realistic food photography. Warm studio key light from upper left and very subtle orange rim on right. TRUE TRANSPARENT BACKGROUND, clean natural alpha edges. No plate, no tabletop, no skewer, no garnish, no herbs, no lemon, no smoke, no fire, no cast shadow outside meat, no typography, no frames, no collage. This object will be positioned on a separate horizontal metal skewer in CSS, so keep meat facing camera and its long axis roughly horizontal.",
+    "source": "exec-38a7837e-14ee-433b-ab8d-e924c928a1ee.png",
+    "generator": "image_gen.imagegen",
+    "transparent_background": true
+  }
+]
