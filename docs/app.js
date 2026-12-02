@@ -2,7 +2,7 @@
 'use strict';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],core=window.CartCore,MENU=window.MENU,money=n=>new Intl.NumberFormat('ru-RU').format(n)+' ₽',esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let cart=[],category='Мангал',query='',selectedHero='lamb-skewer',toastTimer,productQty=1,lastTrigger=null;
+let cart=[],category='Мангал',query='',toastTimer,productQty=1,lastTrigger=null;
 try{cart=core.restore(JSON.parse(localStorage.getItem('pirosmani-cart-v1')||'[]'))}catch{}
 const card=(item,i=0,badge='')=>{const v=item.variants[0];return '<article class="dish-card" style="animation-delay:'+Math.min(i*35,210)+'ms"><button class="dish-image-button" data-product="'+item.id+'" aria-label="Подробнее: '+esc(item.name)+'">'+(badge?'<span class="dish-badge '+(badge==='С огня'?'red':'')+'">'+badge+'</span>':'')+'<img src="'+item.image+'" alt="'+esc(item.name)+'" loading="lazy" decoding="async" width="600" height="450"></button><div class="dish-body"><button class="dish-title" data-product="'+item.id+'">'+esc(item.name)+'</button><div class="dish-weight">'+esc(v.weight)+(item.variants.length>1?' · есть 1 кг':'')+(item.byWeight?' · цена за 100 г':'')+'</div><div class="dish-bottom"><span class="dish-price">'+money(v.price)+'</span><button class="add-button" data-add="'+item.id+'" aria-label="Добавить: '+esc(item.name)+'">В корзину <span>+</span></button></div></div></article>'};
 function renderMenu(){
@@ -12,10 +12,14 @@ function renderMenu(){
  $('#category-heading').textContent=normalized?'Результаты поиска':category==='Мангал'?'Блюда мангала':category;
  $('#dish-count').textContent=visible.length+' '+plural(visible.length,['блюдо','блюда','блюд']);
  $('#no-results').hidden=visible.length>0;
+ $('#mobile-category-name').textContent=normalized?'Поиск по меню':category;
  $$('.category').forEach(b=>{const active=!normalized&&b.dataset.category===category;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
 }
 function plural(n,words){const x=n%100;return words[x>=11&&x<=14?2:n%10===1?0:n%10>=2&&n%10<=4?1:2]}
-$('#categories').innerHTML=['Мангал','Хачапури','Хинкали',...new Set(MENU.map(m=>m.category).filter(x=>!['Мангал','Хачапури','Хинкали'].includes(x))),'Всё меню'].map(c=>'<button class="category" data-category="'+c+'" aria-pressed="false">'+c+'</button>').join('');
+const categoryNames=['Мангал','Хачапури','Хинкали',...new Set(MENU.map(m=>m.category).filter(x=>!['Мангал','Хачапури','Хинкали'].includes(x))),'Всё меню'];
+const categoryMarkup=categoryNames.map(c=>{const items=MENU.filter(m=>c==='Всё меню'||m.category===c),sample=items[0];return '<button class="category" data-category="'+c+'" aria-pressed="false"><img src="'+sample.image+'" alt="" width="48" height="48" loading="lazy"><span>'+c+'<small>'+items.length+' '+plural(items.length,['блюдо','блюда','блюд'])+'</small></span><i aria-hidden="true">↗</i></button>'}).join('');
+$('#categories').innerHTML=categoryMarkup;$('#category-options').innerHTML=categoryMarkup;
+$('#category-trigger').onclick=e=>openDialog($('#category-dialog'),e.currentTarget);
 $('#favorites').innerHTML=[['pork-skewer','С огня'],['khachapuri-adjarian','Грузинская классика'],['khinkali','Ручная лепка'],['lamb-kebab','С огня']].map(([id,b],i)=>card(core.get(id),i,b==='Ручная лепка'?'Хинкали':b)).join('');
 function notify(text){$('#toast').textContent=text;$('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),2800)}
 function persist(){try{localStorage.setItem('pirosmani-cart-v1',JSON.stringify(cart.map(({id,variant,options,qty})=>({id,variant,options,qty}))))}catch{}updateCounters();renderCart()}
@@ -43,7 +47,7 @@ document.addEventListener('click',e=>{
  if(target.hasAttribute('data-product'))product(target.dataset.product,target);
  if(target.hasAttribute('data-add')){const item=core.get(target.dataset.add);if(item.variants.length>1||core.optionGroups(item).length||item.byWeight)product(item.id,target);else add(item.id,0,{},1,target.closest('.dish-card').querySelector('img'))}
  if(target.hasAttribute('data-quick-add'))add(target.dataset.quickAdd,0,{},1,target);
- if(target.hasAttribute('data-category')){category=target.dataset.category;query='';$('#search').value='';renderMenu();target.scrollIntoView({block:'nearest',inline:'nearest',behavior:reduced?'instant':'smooth'})}
+ if(target.hasAttribute('data-category')){category=target.dataset.category;query='';$('#search').value='';renderMenu();if($('#category-dialog').open)$('#category-dialog').close();$('#catalog-main').scrollIntoView({block:'start',behavior:reduced?'instant':'smooth'})}
  if(target.hasAttribute('data-open-cart')){renderCart();openDialog($('#cart-dialog'),target)}
  for(const [attr,change] of [['cartMinus',-1],['cartPlus',1],['cartRemove',0]])if(target.dataset[attr]!==undefined){const idx=+target.dataset[attr];if(!cart[idx])return;if(change===0||cart[idx].qty+change<=0)cart.splice(idx,1);else cart[idx].qty=Math.min(99,cart[idx].qty+change);persist()}
 });

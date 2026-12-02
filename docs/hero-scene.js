@@ -20,7 +20,7 @@ function choose(id){
  document.querySelector('#live-meat-description').textContent=d.description;
  document.querySelector('#live-meat-price').textContent=new Intl.NumberFormat('ru-RU').format(item.variants[0].price)+' ₽';
  document.querySelector('#live-meat-add').setAttribute('aria-label','Добавить '+d.title.toLocaleLowerCase('ru')+' в корзину');
- if(!reduced){detailAnimation?.cancel();detailAnimation=detail.querySelector('.detail-copy').animate([{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'translateY(0)'}],{duration:420,easing:'cubic-bezier(.16,1,.3,1)'})}
+ if(!reduced){detailAnimation?.forEach(a=>a.cancel());detailAnimation=[...detail.querySelectorAll('.detail-copy>*'),detail.querySelector('.live-buy')].map((el,i)=>el.animate([{opacity:0,transform:'translateX(38px)'},{opacity:1,transform:'translateX(0)'}],{duration:540,delay:i*55,fill:'backwards',easing:'cubic-bezier(.16,1,.3,1)'}))}
 }
 parts.forEach(p=>{
  p.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch')choose(p.dataset.meat)});
