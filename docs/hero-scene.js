@@ -5,6 +5,7 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const detail=document.querySelector('#meat-detail'),parts=[...scene.querySelectorAll('.meat-piece')],parallax=scene.querySelector('.scene-parallax');
 const data={
 'lamb-skewer':{title:'Шашлык из баранины',character:'ВЫРАЗИТЕЛЬНАЯ · МЯКОТЬ БАРАНИНЫ',description:'Насыщенный вкус баранины и аромат углей. Для тех, кто любит мангал с характером.',type:'lamb'},
+'veal-skewer':{title:'Шашлык из телятины',character:'БЛАГОРОДНАЯ · ТЕЛЯЧЬЯ ВЫРЕЗКА',description:'Нежная телячья вырезка, румяная корочка и тонкий аромат углей. Чистый вкус мяса, раскрытый огнём.',type:'veal'},
 'pork-skewer':{title:'Шашлык из свинины',character:'СОЧНАЯ · СВИНАЯ ШЕЯ',description:'Мягкая свиная шея с румяной корочкой. Сочный характер настоящего мангала.',type:'pork'},
 'chicken-skewer':{title:'Шашлык из курицы',character:'НЕЖНАЯ · КУРИНАЯ ГРУДКА',description:'Нежная куриная грудка с золотистой корочкой. Лёгкий вкус и тепло живого огня.',type:'chicken'}
 };

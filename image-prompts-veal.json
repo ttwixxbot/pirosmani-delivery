@@ -1,0 +1,8 @@
+{
+  "asset": "docs/assets/cutout-veal.webp",
+  "prompt": "Create one new photorealistic grilled VEAL tenderloin shashlik chunk for an interactive restaurant website. The supplied image is a STYLE AND LIGHTING reference only: match its close-up three-quarter camera, warm upper-left studio lighting, realistic juicy browned surface, sharp natural silhouette and scale. New subject: a single chunky irregular cube of lean veal tenderloin, deep mahogany browned exterior, delicate meat fibres, appetizing dark charcoal sear marks and subtle warm glistening juices, distinctly leaner and darker than the reference lamb. Whole intact grilled piece, NOT sliced open, NOT steak, NO bone. Centered tightly in a square with small safe transparent margin. Genuine transparent background, isolated single piece with no plate, no skewer, no garnish, no text, no ground shadow, no second object. Premium food photography, fully cooked browned exterior.",
+  "source": "exec-81145e64-ec13-4f2c-8248-d2a1c36f1e3f.png",
+  "generator": "image_gen.imagegen",
+  "transparent_background": true,
+  "reference": "docs/assets/cutout-lamb.webp — lighting and photographic style reference"
+}

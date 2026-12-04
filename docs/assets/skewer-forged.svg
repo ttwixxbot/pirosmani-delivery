@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" fill="none">
+  <defs>
+    <linearGradient id="blade" x1="0" y1="156" x2="0" y2="185" gradientUnits="userSpaceOnUse"><stop stop-color="#454c50"/><stop offset=".12" stop-color="#e4e6df"/><stop offset=".34" stop-color="#aeb4b1"/><stop offset=".48" stop-color="#f3e8cd"/><stop offset=".53" stop-color="#777f7c"/><stop offset=".86" stop-color="#3d4443"/><stop offset="1" stop-color="#949e9a"/></linearGradient>
+    <linearGradient id="loop" x1="63" y1="126" x2="85" y2="213" gradientUnits="userSpaceOnUse"><stop stop-color="#fff1cd"/><stop offset=".22" stop-color="#b6bbb6"/><stop offset=".44" stop-color="#535b59"/><stop offset=".67" stop-color="#e0e2d6"/><stop offset=".84" stop-color="#737b78"/><stop offset="1" stop-color="#292e2d"/></linearGradient>
+    <linearGradient id="twist" x1="0" y1="155" x2="0" y2="185" gradientUnits="userSpaceOnUse"><stop stop-color="#f7ead0"/><stop offset=".27" stop-color="#b8c0bb"/><stop offset=".5" stop-color="#535c58"/><stop offset=".75" stop-color="#272d2c"/><stop offset="1" stop-color="#b2aaa0"/></linearGradient>
+    <linearGradient id="edge" x1="240" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#d7dcd7"/><stop offset=".7" stop-color="#aaa99d"/><stop offset="1" stop-color="#ffba73"/></linearGradient>
+  </defs>
+  <!-- Oval forged grip with broad bevels; no round-wire shaft. -->
+  <path d="M145 174C122 154 112 139 85 139H48C5 139 5 209 48 209H85C112 209 122 194 145 174Z" stroke="#242b28" stroke-width="22"/>
+  <path d="M145 170C122 150 112 135 85 135H48C5 135 5 205 48 205H85C112 205 122 190 145 170Z" stroke="url(#loop)" stroke-width="17"/>
+  <path d="M139 167C117 146 108 132 83 132H48C25 132 13 147 13 165" stroke="#f2ead5" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M43 198H85C108 198 116 184 133 173" stroke="#262e2a" stroke-opacity=".6" stroke-width="2"/>
+  <!-- Twisted flat neck catches alternating warm and cool highlights. -->
+  <path d="M132 163C151 153 160 185 178 176S205 155 223 165L250 162V181L224 179C205 169 196 191 178 182S150 169 134 179Z" fill="#343d38"/>
+  <path d="M134 160C151 150 163 182 180 173S207 152 225 162L250 158V178L225 182C207 172 198 188 180 179S151 166 134 176Z" fill="url(#twist)"/>
+  <path d="M136 160C153 155 162 178 180 173S207 153 225 162L246 159" stroke="#d7ddd2" stroke-width="2"/>
+  <path d="M157 164L165 177M190 169L199 181M219 159L226 178" stroke="#202925" stroke-opacity=".75" stroke-width="3"/>
+  <!-- A wide flattened blade with a central ridge, bevel and spear point. -->
+  <path d="M243 159L932 159L998 170L932 184L243 184Z" fill="#242c28"/>
+  <path d="M243 156L932 156L998 170L932 181L243 181Z" fill="url(#blade)"/>
+  <path d="M244 157H931L998 170" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M244 169H931L995 170" stroke="#ebe9d8" stroke-opacity=".55"/>
+  <path d="M246 180H931L995 171" stroke="#121c17" stroke-opacity=".65"/>
+  <path d="M253 157V180M258 157V180" stroke="#454c44" stroke-width="2"/>
+  <path d="M266 168L273 162L280 168L273 175Z" stroke="#545c51"/>
+  <path d="M293 161H903M312 176H864" stroke="#e1e4d7" stroke-opacity=".13"/>
+</svg>
