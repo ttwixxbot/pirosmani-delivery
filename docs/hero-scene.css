@@ -88,7 +88,8 @@
 @media(min-width:2000px){.hero-stage{max-width:1760px;gap:35px}.hero-live h1{font-size:94px}.live-scene{height:740px}.hero-bottom-note{max-width:1672px}.hero-live .hero-copy p{font-size:18px}.hero-pairing img{width:63px;height:63px}.hero-pairing button>span{font-size:15px}.hero-pairing small{font-size:11px}}
 .fire-seal{display:none}
 /* Four independently selectable cuts on one wide, flat forged skewer. */
-.meat-piece{width:20%}.piece-lamb{left:22%}.piece-pork{left:38%}.piece-veal{left:54%}.piece-chicken{left:70%}
+.meat-piece{width:17%}.piece-lamb{left:32%}.piece-pork{left:44%}.piece-veal{left:56%}.piece-chicken{left:68%}
+.metal-skewer{object-fit:contain;filter:drop-shadow(0 8px 7px #0007)}
 .metal-skewer{z-index:0}.meat-piece{z-index:2}.meat-piece.is-active{z-index:4}
 .meat-label{min-width:90px;font-size:13px}.meat-label small{font-size:10px}
 @media(min-width:901px){.hero-stage{max-width:1700px;grid-template-columns:1fr 1.65fr;gap:8px}.hero-live h1{font-size:clamp(54px,4.6vw,78px)}.skewer-assembly{width:108%;top:38%}.hero-bottom-note{max-width:1612px}}
